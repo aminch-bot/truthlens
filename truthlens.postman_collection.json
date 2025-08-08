@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "TruthLens API",
+    "_postman_id": "e6b4ae6e-0f07-4c3f-b16b-9b5f8d0f0abc",
+    "description": "Health + Analyze endpoints for TruthLens local dev",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base}}/health",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analyze",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"text\":\"5G causes COVID-19\"}"
+        },
+        "url": {
+          "raw": "{{base}}/analyze",
+          "host": [
+            "{{base}}"
+          ],
+          "path": [
+            "analyze"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:5001"
+    }
+  ]
+}
