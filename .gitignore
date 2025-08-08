@@ -7,12 +7,10 @@ dist/
 __pycache__/
 *.pyc
 
-# Env/keys
+# Env
 .env
 
-# OS/editor
+# OS/editor cruft
 .DS_Store
 Thumbs.db
-
-# Logs
 *.log
