@@ -1,0 +1,18 @@
+﻿# Node
+node_modules/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Env/keys
+.env
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

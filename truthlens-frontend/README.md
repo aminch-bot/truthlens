@@ -2,8 +2,8 @@
 
 ## Quickstart (Windows PowerShell)
 ```powershell
-# 1) Unzip this folder somewhere, e.g. C:\Users\ameen\Desktop\truthlens\frontend
-cd C:\Users\ameen\Desktop\truthlens\frontend
+# 1) Unzip this folder somewhere, e.g.
+
 
 # 2) Create .env from example
 copy .env.example .env
@@ -13,5 +13,5 @@ copy .env.example .env
 npm install
 npm run dev
 ```
-
+# the exact way to run the program can be  found in the report submited 
 Open the URL shown (usually http://127.0.0.1:5173), paste text, and click **Analyze**.
